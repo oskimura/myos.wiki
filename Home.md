@@ -9,3 +9,4 @@ Welcome to the myos wiki!
 * http://d.hatena.ne.jp/wocota/searchdiary?word=*%5B%BC%AB%BA%EEOS%5D
 * http://d.hatena.ne.jp/outland_karasu/20070603/1180870528
 * http://community.osdev.info/index.php?FrontPage
+* http://www.intel.co.jp/content/www/jp/ja/developer/download.html
